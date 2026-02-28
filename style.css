@@ -1,0 +1,59 @@
+/* style.css */
+body {
+  font-family: sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 50px;
+  background-color: #f0f2f5;
+}
+
+.app-container {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+}
+
+/* Task 4: Completed Item Style */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+li:hover {
+  background-color: #f9f9f9;
+}
+
+button {
+  cursor: pointer;
+  padding: 8px;
+}
+
+#addBtn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+}
+
+#clearBtn {
+  width: 100%;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  margin-top: 10px;
+}
